@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+artifacts/
+cache/
+typechain-types/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+config.env
+
+# Generated files
+generated_images/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+coverage.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Hardhat
+deployments/localhost/
+

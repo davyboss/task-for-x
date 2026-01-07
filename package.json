@@ -1,0 +1,39 @@
+{
+  "name": "mood-nft-arbitrum",
+  "version": "1.0.0",
+  "description": "Generate AI images from mood descriptions and mint them as NFTs on Arbitrum",
+  "main": "src/index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.cjs --network arbitrum",
+    "deploy:sepolia": "hardhat run scripts/deploy.cjs --network arbitrumSepolia",
+    "mint": "node src/index.js",
+    "test": "hardhat test"
+  },
+  "keywords": [
+    "nft",
+    "arbitrum",
+    "ai",
+    "mood",
+    "ethereum"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.1",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0",
+    "form-data": "^4.0.0",
+    "inquirer": "^9.2.12",
+    "openai": "^4.24.1",
+    "ora": "^8.0.1",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.4"
+  },
+  "type": "module"
+}
+
